@@ -22,6 +22,7 @@ Most AI-agent projects start by asking *"Which agents should we build?"* This pr
 - [Roadmap](#roadmap)
 - [Repository Structure](#repository-structure)
 - [Contributing](#contributing)
+- [License](#license)
 
 ---
 
@@ -214,3 +215,9 @@ Contributions are welcome, especially:
 - Improvements to the templates and the scoring model
 
 When proposing an agent, show the chain behind it: **Pain → Gap → Root Cause → Improved Process → Agent**. An agent without that chain is out of scope.
+
+---
+
+## License
+
+This work is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE) (CC BY 4.0). You may use, share and adapt it, including commercially, as long as you credit **Anthony Christmantoro** ([www.anthony.id](https://www.anthony.id/)), link to the license and say if you made changes.
